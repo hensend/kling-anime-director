@@ -1,0 +1,16 @@
+*
+!/.gitignore
+!/SKILL.md
+!/README.md
+!/requirements.txt
+!/agents/
+!/agents/openai.yaml
+!/scripts/
+!/scripts/*.py
+!/tests/
+!/tests/*.py
+!/references/
+!/references/*.md
+!/examples/
+!/examples/part.txt
+!/examples/scene.json

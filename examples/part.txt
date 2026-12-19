@@ -1,0 +1,14 @@
+START FRAME = REFERENCE SHEET. Hold the sheet of 3 panels for 6 frames. HARD CUT to full-frame animation. Time begins at the cut. Design references only.
+FACES: PANEL 1 is the amber helmet of the sealed suit. Opaque visor throughout.
+LOOK: Ink contours, flat cel shadows, drifting frost against deep blue steel.
+THE FILM: 20 seconds. Hard cuts only at 10.0. The pilot chooses to let the cabin go.
+CHARACTERS: PANEL 2 is the red latch. PANEL 3 is the docking bay. Pilot left, cable leads right.
+VOICES: Japanese. PILOT speaks quietly through the radio. Only quoted speech.
+AUDIO: Three relay clicks. Let the last click return as a distant echo. No score.
+WHOLE VIDEO: One pilot. No subtitles. No lettering.
+0.0-3.0 | Track right along the taut cable until the pilot's amber glove grips the red latch.
+3.0-6.0 | A second glove appears behind the glass on the right. VOICE, PILOT, relieved: 「いたんだ。」
+6.0-10.0 | The camera follows the pilot's thumb as it lifts the safety cover. The cable pulls tighter.
+10.0-13.0 | HARD CUT: Side view, amber suit left, red latch center. The pilot pulls. Three clicks as the clamps release.
+13.0-16.0 | Follow the slack cable down. The cabin behind the glass drifts to the right, taking the second glove with it.
+16.0-20.0 | LAST PICTURE: The red latch fills the left third. A loose cable hangs below. Only frost moves.

@@ -1,0 +1,7 @@
+{
+  "part": 1, "duration": 20,
+  "entry": {"pilot.position": "left", "cable": "taut", "cabin": "docked", "latch": "locked"},
+  "exit": {"pilot.position": "left", "cable": "slack", "cabin": "moving right", "latch": "open"},
+  "causes": {"cable": "13s clamps release", "cabin": "13s cable no longer restrains cabin", "latch": "10s pilot pulls"},
+  "beats": [[0, 6, 3, "find the second glove"], [6, 13, 8, "release the cabin"], [13, 20, 2, "feel the separation"]]
+}

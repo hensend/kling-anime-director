@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kling Anime Director"
+  short_description: "Direct, assemble and review connected anime scenes"
+  default_prompt: "Use $kling-anime-director to plan an original anime scene with timed beats and continuity checks."
