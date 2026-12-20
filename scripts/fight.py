@@ -5,6 +5,7 @@ import re
 import math
 
 import director
+import impact
 from check import check
 
 
@@ -75,6 +76,7 @@ def inspect_plan(text, scene, panels, previous=None):
         if not all(isinstance(x, str) and x.strip() for x in (limb, target, effect)):
             raise ValueError("record limb, target and effect")
     check_staging(scene, rows)
+    impact.validate(scene, rows)
     for key in ("motion", "sound", "damage", "landmark", "light"):
         if key not in scene["exit"]:
             raise ValueError("missing exit field " + key)

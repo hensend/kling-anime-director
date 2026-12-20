@@ -16,6 +16,10 @@ The fight checker also requires one staging entry per exchange. For older record
 
 The sample has 19 story seconds plus one second for the sheet preset. Its seven takes deliberately exceed the quiet-scene preset. Use fight.py for combat and check.py for ordinary scenes. In a Claude chat without local tools upload the skill ZIP where custom skills are supported or supply SKILL.md and the linked text files for manual planning. Never assume access to a generator.
 
+## Impact screens
+
+For the optional impact plan in the duel example, run `python scripts/impact.py examples/duel.json`. The [guide](references/impact.md) explains how to place the numbered drawings and check the prompt with fight.py. Existing records without impacts still work.
+
 ## Try it offline
 
 Use Python 3.10 or newer in a virtual environment. On Windows substitute `py -3` for `python` if needed. From the repository root, try the text tools with no extra packages.

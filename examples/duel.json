@@ -127,9 +127,22 @@
       "travel": 0.167,
       "reaction_delay": 0,
       "hit_sound_delay": 0,
-      "accent_delay": null,
+      "accent_delay": 0,
       "approach": "shoulder drives forward",
       "reaction": "guard folds instantly"
+    }
+  ],
+  "impacts": [
+    {
+      "at": 14,
+      "mode": "eruption",
+      "seconds": 0.4,
+      "source": "red hood on the left",
+      "target": "ivory guard on the right",
+      "anchor": "the palm dent in the ivory plate just right of center",
+      "shape": "pressure cone",
+      "vector": "to the right",
+      "release": "The bent guard is already tumbling right. A fan of bolts overtakes him as the camera races beside his shoulders. Bass rolls into the rail squeal."
     }
   ]
 }
