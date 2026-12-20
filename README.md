@@ -2,6 +2,20 @@
 
 A skill for directing an original anime short from story logic through the final audio and picture review. It combines an agent-readable [workflow](SKILL.md) with local Python tools for timed prompts, continuity, reference sheets, editing and subtitles.
 
+## Fight direction for Claude Code and Codex
+
+Ask either host to use kling-anime-director for an original sakuga fight. Try “Plan a 19-second reversal on a damaged bridge. Give me the timed Kling prompt, fight record and handoff. Stay offline.”
+
+Read the [fight guide](references/fight.md), [prompt](examples/duel.txt) and [companion state](examples/duel.json). Each exchanges row holds preparation start, contact start, consequence start in seconds, attacking limb, target and visible effect. The three times must be ordered prompt beat starts. Record motion, sound, damage, landmark and light at exit. Append the preceding accepted JSON path for later parts.
+
+~~~sh
+python scripts/fight.py examples/duel.txt examples/duel.json 4
+~~~
+
+The fight checker also requires one staging entry per exchange. For older records add the staging list illustrated in the duel example before checking a new prompt. See [space, speed and weight](references/fight.md) for units and visual checks. The numerical check tests your blocking assumptions. Verify the rendered positions and reactions visually.
+
+The sample has 19 story seconds plus one second for the sheet preset. Its seven takes deliberately exceed the quiet-scene preset. Use fight.py for combat and check.py for ordinary scenes. In a Claude chat without local tools upload the skill ZIP where custom skills are supported or supply SKILL.md and the linked text files for manual planning. Never assume access to a generator.
+
 ## Try it offline
 
 Use Python 3.10 or newer in a virtual environment. On Windows substitute `py -3` for `python` if needed. From the repository root, try the text tools with no extra packages.

@@ -24,7 +24,7 @@ def signs(s):
     return len(re.sub(r"[\s。、！？…―ー・「」!?.,~〜-]", "", s))
 
 
-def check(text, panels=0):
+def check(text, panels=0, *, fight=False):
     fix, look = [], []
     beats = [
         (float(a), float(b), t)
@@ -144,7 +144,9 @@ def check(text, panels=0):
         look.append(
             "a line in the last beat: the last picture should be held and silent"
         )
-    if b - a < 3:
+    if fight and b - a < 3:
+        look.append('Short moving exit. Verify enough clean motion survives the trim.')
+    elif b - a < 3:
         look.append(
             f"last beat is only {b - a:.1f} s: delays eat it. End on a picture held 3 to 4 s"
         )
@@ -211,7 +213,7 @@ def check(text, panels=0):
         fix.append(f"{len(text)} characters, the limit is 32,768")
     elif not 5000 <= len(text) <= 12000 and end > 30:
         look.append(f"{len(text)} characters; our good 45 s texts had 7,600 to 10,900")
-    if len(cuts) > 4:
+    if not fight and len(cuts) > 4:
         fix.append(f"{len(cuts)} takes exceed the four-take preset")
     if re.search(r"\balready (burning|falling|on fire|flying|tilting)", text):
         look.append("Is the cause visible in this or the previous scene?")

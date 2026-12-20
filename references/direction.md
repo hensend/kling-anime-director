@@ -10,6 +10,8 @@ Use scale to tell the story. Repeat the same lens distance and blocking after a 
 
 ## Make a fight legible
 
+Use [the fight guide](fight.md) for the full action workflow.
+
 Assign each fighter a range, habit, resource and exploitable weakness. A heavy guard plants before absorbing force. A quick opponent wins angles but needs an exit. Write a short exchange as a prediction, counter and consequence.
 
 | Beat | Staging | State carried forward |

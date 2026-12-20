@@ -1,0 +1,135 @@
+{
+  "part": 1,
+  "duration": 19,
+  "entry": {
+    "runner": "left, moving right",
+    "guard": "right, planted",
+    "damage": "intact plate and rail",
+    "landmark": "mast far right, loose sleeper",
+    "motion": "right palm approaching block",
+    "sound": "wind",
+    "light": "amber from left"
+  },
+  "exit": {
+    "runner": "left, planted with right arm extended",
+    "guard": "right, heels sliding toward mast",
+    "damage": "dented plate, bent rail",
+    "landmark": "mast far right, sleeper torn loose",
+    "motion": "guard sliding right, mast still ahead",
+    "sound": "sustained rail squeal",
+    "light": "amber from left"
+  },
+  "causes": {
+    "runner": "13-15 plants and strikes",
+    "guard": "15-17 lands on heels",
+    "damage": "14-17 palm dents plate and heels bend rail",
+    "landmark": "8-11 stomp tears bolts free",
+    "motion": "15-19 shove drives slide",
+    "sound": "17 heels scrape rail"
+  },
+  "beats": [
+    [
+      0,
+      2,
+      6,
+      "commit"
+    ],
+    [
+      2,
+      4,
+      8,
+      "block and repel"
+    ],
+    [
+      4,
+      7,
+      2,
+      "spot the lever"
+    ],
+    [
+      7,
+      10,
+      7,
+      "stomp loose end"
+    ],
+    [
+      10,
+      13,
+      9,
+      "uproot the guard"
+    ],
+    [
+      13,
+      17,
+      10,
+      "exploit opening"
+    ],
+    [
+      17,
+      19,
+      4,
+      "carry the slide"
+    ]
+  ],
+  "exchanges": [
+    [
+      0,
+      2,
+      3,
+      "right palm",
+      "left forearm",
+      "runner skids left"
+    ],
+    [
+      7,
+      8,
+      10,
+      "right heel",
+      "sleeper",
+      "guard loses footing"
+    ],
+    [
+      13,
+      14,
+      15,
+      "right palm",
+      "breastplate",
+      "guard slides right"
+    ]
+  ],
+  "staging": [
+    {
+      "gap": 2,
+      "closing": 1.45,
+      "reach": 0.7,
+      "travel": 0.16,
+      "reaction_delay": 0,
+      "hit_sound_delay": 0,
+      "accent_delay": null,
+      "approach": "closes to arm",
+      "reaction": "forearm jolts back"
+    },
+    {
+      "gap": 0.9,
+      "closing": 0.12,
+      "reach": 0.95,
+      "travel": 0.125,
+      "reaction_delay": 0,
+      "hit_sound_delay": 0,
+      "accent_delay": null,
+      "approach": "heel whips down",
+      "reaction": "steel bows instantly"
+    },
+    {
+      "gap": 0.8,
+      "closing": 0.22,
+      "reach": 0.7,
+      "travel": 0.167,
+      "reaction_delay": 0,
+      "hit_sound_delay": 0,
+      "accent_delay": null,
+      "approach": "shoulder drives forward",
+      "reaction": "guard folds instantly"
+    }
+  ]
+}

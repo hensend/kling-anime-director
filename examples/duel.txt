@@ -1,0 +1,24 @@
+START FRAME = REFERENCE SHEET. Hold the sheet of 4 panels for 6 frames. HARD CUT to full-frame animation. Time begins at the cut. Design references only.
+FACES: PANEL 1 is the runner with a cropped red hood and square goggles. PANEL 2 is the broad ivory guard with a black visor.
+LOOK: Hand-drawn theatrical 2D anime. Tapered ink contours, hard cel shadows, amber backlight from left. Cyan sparks only under the runner's boots. Preserve solid silhouettes through every smear.
+THE FILM: 19 seconds. Hard cuts only at 2.0, 4.0, 7.0, 10.0, 13.0, 17.0. The runner learns to use the guard's planted stance against him.
+CHARACTERS: Runner left facing right, guard right facing left. PANEL 3 is the elevated rail bridge with a signal mast at far right. PANEL 4 is the loose steel sleeper under the guard's heels.
+VOICES: No speech.
+AUDIO: No score. Thin wind, shoe scrape, dry contact, delayed steel groan. Leave space before the reversal.
+WHOLE VIDEO: Two fighters. No lettering. No subtitles. Preserve the left to right axis. No extra limbs or floating particles.
+0.0-1.0 | Low lateral wide. Two metres apart with open air behind the guard and a low rail three metres to his right. The runner drives off the left boot, hips winding toward the guard. His heels pin the right end of a loose sleeper beside the mast.
+1.0-2.0 | The runner closes to arm's length, then snaps a right palm toward the guard in four frames, red sleeve stretching into a single brushstroke.
+2.0-3.0 | HARD CUT: Tight side view. The guard's left forearm meets the right palm. Dry clap on contact. The guard's forearm jolts back a handspan and the runner's elbow buckles instantly. The guard steps in.
+3.0-4.0 | The guard shoves through the same forearm. The runner skids left on both boots, ripping a cyan scratch across the deck.
+4.0-5.5 | HARD CUT: Static profile wide, mast right. The guard digs both heels into the sleeper. Its loose left end lifts beside the runner with a rusty squeal.
+5.5-7.0 | The runner sinks into a crouch on the left, eyes locked on the lifted steel. Wind dies.
+7.0-8.0 | HARD CUT: Ground level along the sleeper. The runner springs up just above its left end, right heel drawn tight underneath. The heel whips down in three frames.
+8.0-9.0 | The right heel strikes the sleeper with a dull knock. The steel bows instantly and the knee compresses. Bolts pop in sequence.
+9.0-10.0 | Follow the buckle racing right under the guard's heels. A high metal note climbs.
+10.0-11.0 | HARD CUT: Side wide in moving black graphite on white paper. The sleeper snaps up at the right, kicking both heels clear.
+11.0-12.0 | The guard pitches backward toward the right mast, curved ink strokes tracing the arc of the shoulders.
+12.0-13.0 | From the left the runner lunges after him through a fan of torn bolts, right hand pulled to the ribs. The metal note cuts out.
+13.0-14.0 | HARD CUT: Restore amber color. Tight lateral view. The runner's left boot plants beneath the guard's raised forearm, hips turning right. The shoulder drives forward and the palm snaps out in four frames.
+14.0-15.0 | The right palm lands squarely on the exposed ivory breastplate. The plate dents on contact with a dry crack. The guard folds instantly and hurtles right, boots trailing.
+15.0-17.0 | The guard crosses the remaining gap and hits the same low rail heels first. His knees buckle as the rail bends and groans under his weight.
+17.0-19.0 | HARD CUT: LAST PICTURE: Low wide. Both large silhouettes fill half the frame height. The guard slides right along the rail toward the mast, still short of it. The runner stays left with right arm extended. Dust and a long rail squeal travel right.
